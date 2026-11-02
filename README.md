@@ -5,7 +5,7 @@
 
 ### Publications
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02001) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/Nepco) **[NDSS 2027], [CCF-A], [CORE-A\*], [All-Positive Review Scores!]**    
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02001) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/Nepco) **[NDSS 2027], [CCF-A], [CORE-A\*]**    
   ***"Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC"***      
   ***Chungang Lin***, Xuying Meng, Tianyu Zuo, Weiyao Zhang, Meng Shen, Ruijie Zhao, Guanming Che, Ruiqi Meng, Ziyue Huang, Haitong Luo, Zhiwei Xu, Zhang Yujun  
 
@@ -17,7 +17,7 @@
   ***"TraGe: A Generic Packet Representation for Traffic Classification Based on Header-Payload Differences"***  
   ***Chungang Lin***, Yilong Jiang, Weiyao Zhang, Xuying Meng, Tianyu Zuo, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494) **[IEEE ICASSP 2026], [CCF-B], [All-Positive Review Scores!]**      
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494) **[IEEE ICASSP 2026], [CCF-B]**      
   ***"Nethira: A Heterogeneity-aware Hierarchical Pre-trained Model for Network Traffic Classification"***   
   ***Chungang Lin***, Weiyao Zhang, Haitong Luo, Xuying Meng, Yujun Zhang  
 
@@ -37,11 +37,11 @@
   ***"Sparse Gaussian Markov Modeling for Robust and Trustworthy Unknown Cyber Defense"***  
   Chao Zha, Tian Liu, ***Chungang Lin***, Bing Bai, Ruyun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17961) **[IEEE CSCloud 2026], [CCF-C], [All-Positive Review Scores!]**    
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17961) **[IEEE CSCloud 2026], [CCF-C]**    
   ***"Shortcut in Generalization: Rethinking Evaluation Protocol for Encrypted Traffic Classification"***  
   Qiming Yu, ***Chungang Lin***, Zhengyi Ma, Zijia Song, Yuliang Lu, Guozheng Yang, Dongzhen Qi
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17978) **[IEEE CSCloud 2026], [CCF-C], [All-Positive Review Scores!]**    
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17978) **[IEEE CSCloud 2026], [CCF-C]**    
   ***"NetCoFi: A Budget-Aware Coarse-Fine Dual-Branch Model for Encrypted Traffic Classification"***  
   Zhengyi Ma, Qiming Yu, ***Chungang Lin***, Wentao Cui, Zijia Song, Guozheng Yang
 
