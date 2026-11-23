@@ -33,6 +33,10 @@
   ***"Accelerating traffic engineering optimization for segment routing: A recommendation perspective"***       
   Linghao Wang, Miao Wang, ***Chungang Lin***, Yujun Zhang  
 
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]([https://arxiv.org/abs/2610.17961](https://www.ejournal.org.cn/cn/article/doi/10.12263/DZXB.20250576)) **[Acta Electronica Sinica 2026], [CCF A for Chinese Journals]**    
+  ***"Spectral-Aware Graph Pre-training and Prompt Tuning Framework for Network Traffic Anomaly Detection"***  
+  Haitong Luo, Weiyao Zhang, ***Chungang Lin***, Xuying Meng, Yujun Zhang    
+
 - [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11417162) **[IEEE TCCN 2026], [SCI-1]**     
   ***"Sparse Gaussian Markov Modeling for Robust and Trustworthy Unknown Cyber Defense"***  
   Chao Zha, Tian Liu, ***Chungang Lin***, Bing Bai, Ruyun Zhang  
