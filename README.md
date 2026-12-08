@@ -1,7 +1,10 @@
 ## Chungang Lin (林纯钢)
 
 - I am ***Chungang Lin***, a PhD candidate at the Institute of Computing Technology, Chinese Academy of Sciences.
+- I am very fortunate to be advised by Prof. [Yujun Zhang](https://ict.cas.cn/sourcedb/cn/jssrck/2009) and Assoc. Prof. [Xuying Meng](https://ict.cas.cn/sourcedb/cn/jssrck/202012/t20201204_5808220.html).
 - My research interests mainly include Network Traffic Analysis, Network Foundation Models, and Network Security.
+- Please feel free to look around and email me at <a href="mailto:chunganglin@gmail.com"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a> (chunganglin [at] gmail [dot] com) or <a href="mailto:linchungang22s@ict.ac.cn"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a> (linchungang22s [at] ict [dot] ac [dot] cn) if you have any questions or comments about my work.
+
 
 ### Publications
 
