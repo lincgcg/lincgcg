@@ -75,5 +75,5 @@
 - IEEE Transactions on Network and Service Management
 
 #### Artifact Evaluation Committee
-- USENIX OSDI 2026, USENIX NSDI 2027, ACM EuroSys 2027, ISOC NDSS 2027, IEEE HPCA 2027...
+- USENIX OSDI 2026, USENIX NSDI 2027, USENIX Security 2027, ISOC NDSS 2027, ACM EuroSys 2027, IEEE HPCA 2027...
 
