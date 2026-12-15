@@ -77,6 +77,7 @@
 - IEEE Transactions on Networking
 - IEEE Transactions on Dependable and Secure Computing
 - IEEE Transactions on Network and Service Management
+- IEEE Open Journal of Signal Processing
 
 #### Artifact Evaluation Committee
 - USENIX OSDI 2026, USENIX NSDI 2027, USENIX Security 2027, ISOC NDSS 2027, ACM EuroSys 2027, IEEE HPCA 2027...
