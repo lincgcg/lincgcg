@@ -12,9 +12,13 @@
   ***"Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC"***      
   ***Chungang Lin***, Xuying Meng, Tianyu Zuo, Weiyao Zhang, Meng Shen, Ruijie Zhao, Guanming Che, Ruiqi Meng, Ziyue Huang, Haitong Luo, Zhiwei Xu, Zhang Yujun  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11658936/) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraCare-ICT) **[IEEE TDSC 2026], [CCF-A]**     
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11658936/) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraCare-ICT) **[IEEE TDSC], [CCF-A]**     
   ***"Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification"***      
   ***Chungang Lin***, Weiyao Zhang, Meng Shen, Yilong Jiang, Tianyu Zuo, Haitong Luo, Yequan Wang, Xuying Meng, Yujun Zhang
+
+- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]() [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/FIDET) **[IEEE TDSC], [CCF-A]**     
+  ***"A Fine-grained Dual-Encoder Framework With Pre-trained Transformer for Traffic Classification"***      
+  ***Chungang Lin***, Weiyao Zhang, Yilong Jiang, Tianyu Zuo, Chao Zha, Meng Shen, Xuying Meng, Yujun Zhang
 
 - [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2506.14151) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraGe) **[IEEE/ACM IWQoS 2025], [CCF-B]**        
   ***"TraGe: A Generic Packet Representation for Traffic Classification Based on Header-Payload Differences"***  
