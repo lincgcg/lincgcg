@@ -80,5 +80,10 @@
 - IEEE Open Journal of Signal Processing
 
 #### Artifact Evaluation Committee
-- USENIX OSDI 2026, USENIX NSDI 2027, USENIX Security 2027, ISOC NDSS 2027, ACM EuroSys 2027, IEEE HPCA 2027...
+- [USENIX OSDI 2026] 20th USENIX Symposium on Operating Systems Design and Implementation.
+- [USENIX NSDI 2027] 24th USENIX Symposium on Networked Systems Design and Implementation.
+- [USENIX Security 2027] The 36th USENIX Security Symposium.
+- [ISOC NDSS 2027] ISOC Network and Distributed System Security Symposium.
+- [ACM EuroSys 2027] The 22nd European Conference on Computer Systems.
+- [IEEE HPCA 2027] The 33rd IEEE International Symposium on High-Performance Computer Architecture.
 
