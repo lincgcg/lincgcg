@@ -24,9 +24,11 @@
   ***"TraGe: A Generic Packet Representation for Traffic Classification Based on Header-Payload Differences"***  
   ***Chungang Lin***, Yilong Jiang, Weiyao Zhang, Xuying Meng, Tianyu Zuo, Yujun Zhang  
 
-- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494)</sub> **[IEEE ICASSP 2026], [CCF-B]**      
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/Nethira)</sub> **[IEEE ICASSP 2026], [CCF-B]**      
   ***"Nethira: A Heterogeneity-aware Hierarchical Pre-trained Model for Network Traffic Classification"***   
   ***Chungang Lin***, Weiyao Zhang, Haitong Luo, Xuying Meng, Yujun Zhang  
+
+
 
 - <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ojs.aaai.org/index.php/AAAI/article/view/40510) [![code](https://img.shields.io/badge/code-red)](https://github.com/luohaitong/SpecDetect)</sub> **[AAAI 2026], [CCF-A], [CORE-A\*]**    
   ***"SpecDetect: Simple, Fast, and Training-Free Detection of LLM-Generated Text via Spectral Analysis"***  
