@@ -3,70 +3,70 @@
 - I am ***Chungang Lin***, a PhD candidate at the Institute of Computing Technology, Chinese Academy of Sciences.
 - I am very fortunate to be advised by Prof. [Yujun Zhang](https://ict.cas.cn/sourcedb/cn/jssrck/200909/t20090917_2496789.html) and Assoc. Prof. [Xuying Meng](https://ict.cas.cn/sourcedb/cn/jssrck/202012/t20201204_5808220.html).
 - My research interests mainly include Network Traffic Analysis, Network Foundation Models, and Network Security.
-- Please feel free to look around and email me at <a href="mailto:chunganglin@gmail.com"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a> (chunganglin [at] gmail [dot] com) or <a href="mailto:linchungang22s@ict.ac.cn"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a> (linchungang22s [at] ict [dot] ac [dot] cn) if you have any questions or comments about my work.
+- Please feel free to look around and email me at <sub><a href="mailto:chunganglin@gmail.com"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a></sub> (chunganglin [at] gmail [dot] com) or <sub><a href="mailto:linchungang22s@ict.ac.cn"><img src="https://github.githubassets.com/images/icons/emoji/unicode/2709.png" width="18" alt="✉️"></a></sub> (linchungang22s [at] ict [dot] ac [dot] cn) if you have any questions or comments about my work.
 
 
 ### Publications
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02001) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/Nepco) **[NDSS 2027], [CCF-A], [CORE-A\*]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02001) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/Nepco)</sub> **[NDSS 2027], [CCF-A], [CORE-A\*]**  
   ***"Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC"***      
   ***Chungang Lin***, Xuying Meng, Tianyu Zuo, Weiyao Zhang, Meng Shen, Ruijie Zhao, Guanming Che, Ruiqi Meng, Ziyue Huang, Haitong Luo, Zhiwei Xu, Zhang Yujun  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11658936/) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraCare-ICT) **[IEEE TDSC], [CCF-A]**     
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11658936/) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraCare-ICT)</sub> **[IEEE TDSC], [CCF-A]**     
   ***"Is the Data Really Noisy? Rethinking Traffic Filtering for Encrypted Traffic Classification"***      
   ***Chungang Lin***, Weiyao Zhang, Meng Shen, Yilong Jiang, Tianyu Zuo, Haitong Luo, Yequan Wang, Xuying Meng, Yujun Zhang
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]() [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/FIDET) **[IEEE TDSC], [CCF-A]**     
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]() [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/FIDET)</sub> **[IEEE TDSC], [CCF-A]**     
   ***"A Fine-grained Dual-Encoder Framework With Pre-trained Transformer for Traffic Classification"***      
   ***Chungang Lin***, Weiyao Zhang, Yilong Jiang, Tianyu Zuo, Chao Zha, Meng Shen, Xuying Meng, Yujun Zhang
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2506.14151) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraGe) **[IEEE/ACM IWQoS 2025], [CCF-B]**        
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2506.14151) [![code](https://img.shields.io/badge/code-red)](https://github.com/lincgcg/TraGe)</sub> **[IEEE/ACM IWQoS 2025], [CCF-B]**        
   ***"TraGe: A Generic Packet Representation for Traffic Classification Based on Header-Payload Differences"***  
   ***Chungang Lin***, Yilong Jiang, Weiyao Zhang, Xuying Meng, Tianyu Zuo, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494) **[IEEE ICASSP 2026], [CCF-B]**      
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2601.22494)</sub> **[IEEE ICASSP 2026], [CCF-B]**      
   ***"Nethira: A Heterogeneity-aware Hierarchical Pre-trained Model for Network Traffic Classification"***   
   ***Chungang Lin***, Weiyao Zhang, Haitong Luo, Xuying Meng, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ojs.aaai.org/index.php/AAAI/article/view/40510) [![code](https://img.shields.io/badge/code-red)](https://github.com/luohaitong/SpecDetect) **[AAAI 2026], [CCF-A], [CORE-A\*]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ojs.aaai.org/index.php/AAAI/article/view/40510) [![code](https://img.shields.io/badge/code-red)](https://github.com/luohaitong/SpecDetect)</sub> **[AAAI 2026], [CCF-A], [CORE-A\*]**    
   ***"SpecDetect: Simple, Fast, and Training-Free Detection of LLM-Generated Text via Spectral Analysis"***  
   Haitong Luo, Weiyao Zhang, Suhang Wang, Wenji Zou, ***Chungang Lin***, Xuying Meng, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.03579) **[IEEE INFOCOM 2026], [CCF-A], [CORE-A\*]**     
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.03579)</sub> **[IEEE INFOCOM 2026], [CCF-A], [CORE-A\*]**     
   ***"Heterogeneity-Oblivious Robust Federated Learning"***      
   Weiyao Zhang, Jinyang Li, Qi Song, Miao Wang, ***Chungang Lin***, Haitong Luo, Xuying Meng, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://www.sciencedirect.com/science/article/abs/pii/S1389128625001926) [![code](https://img.shields.io/badge/code-red)](https://github.com/RS4SR/RS4SR) **[Elsevier ComNet 2025], [CCF-B]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://www.sciencedirect.com/science/article/abs/pii/S1389128625001926) [![code](https://img.shields.io/badge/code-red)](https://github.com/RS4SR/RS4SR)</sub> **[Elsevier ComNet 2025], [CCF-B]**    
   ***"Accelerating traffic engineering optimization for segment routing: A recommendation perspective"***       
   Linghao Wang, Miao Wang, ***Chungang Lin***, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]([https://arxiv.org/abs/2610.17961](https://www.ejournal.org.cn/cn/article/doi/10.12263/DZXB.20250576)) **[Acta Electronica Sinica 2026], [CCF A for Chinese Journals]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)]([https://arxiv.org/abs/2610.17961](https://www.ejournal.org.cn/cn/article/doi/10.12263/DZXB.20250576))</sub> **[Acta Electronica Sinica 2026], [CCF A for Chinese Journals]**    
   ***"Spectral-Aware Graph Pre-training and Prompt Tuning Framework for Network Traffic Anomaly Detection"***  
   Haitong Luo, Weiyao Zhang, ***Chungang Lin***, Xuying Meng, Yujun Zhang    
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11417162) **[IEEE TCCN 2026], [SCI-1]**     
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://ieeexplore.ieee.org/abstract/document/11417162)</sub> **[IEEE TCCN 2026], [SCI-1]**     
   ***"Sparse Gaussian Markov Modeling for Robust and Trustworthy Unknown Cyber Defense"***  
   Chao Zha, Tian Liu, ***Chungang Lin***, Bing Bai, Ruyun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17961) **[IEEE CSCloud 2026], [CCF-C]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17961)</sub> **[IEEE CSCloud 2026], [CCF-C]**    
   ***"Shortcut in Generalization: Rethinking Evaluation Protocol for Encrypted Traffic Classification"***  
   Qiming Yu, ***Chungang Lin***, Zhengyi Ma, Zijia Song, Yuliang Lu, Guozheng Yang, Dongzhen Qi
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17978) **[IEEE CSCloud 2026], [CCF-C]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2610.17978)</sub> **[IEEE CSCloud 2026], [CCF-C]**    
   ***"NetCoFi: A Budget-Aware Coarse-Fine Dual-Branch Model for Encrypted Traffic Classification"***  
   Zhengyi Ma, Qiming Yu, ***Chungang Lin***, Wentao Cui, Zijia Song, Guozheng Yang
 
 ### Highlight Preprint
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2304.09513) [![code](https://img.shields.io/badge/code-red)](https://github.com/ict-net/NetGPT) **[arXiv'23], [Google Scholar Citations: 100+]**  
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2304.09513) [![code](https://img.shields.io/badge/code-red)](https://github.com/ict-net/NetGPT)</sub> **[arXiv'23], [Google Scholar Citations: 100+]**  
   ***"NetGPT: Generative Pretrained Transformer for Network Traffic"***  
   Xuying Meng, ***Chungang Lin***, Yequan Wang, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02282)  **[arXiv'25]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2508.02282)</sub>  **[arXiv'25]**    
   ***"Distillation-Enhanced Clustering Acceleration for Encrypted Traffic Classification"***  
   Ziyue Huang, ***Chungang Lin***, Weiyao Zhang, Xuying Meng, Yujun Zhang  
 
-- [![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2608.25944)  **[arXiv'26]**    
+- <sub>[![paper](https://img.shields.io/badge/paper-0366d6?style=flat-square)](https://arxiv.org/abs/2608.25944)</sub>  **[arXiv'26]**    
   ***"Unveiling Spectral Mechanisms in Training-Free LLM Text Detection"***  
   Haitong Luo, Xuying Meng, Weiyao Zhang, Wenji Zou, Shengfeng Lou, Xuefeng Jiang, ***Chungang Lin***, Yujun Zhang
 
