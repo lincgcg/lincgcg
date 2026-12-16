@@ -74,16 +74,17 @@
 
 #### External Reviewer
 
-- IEEE Transactions on Networking
-- IEEE Transactions on Dependable and Secure Computing
-- IEEE Transactions on Network and Service Management
-- IEEE Open Journal of Signal Processing
+- <sub>[![IEEE ToN](https://img.shields.io/badge/IEEE%20ToN-2e8540?style=flat-square)](https://www.comsoc.org/publications/journals/ieee-tnet)</sub> IEEE Transactions on Networking
+- <sub>[![IEEE TDSC](https://img.shields.io/badge/IEEE%20TDSC-2e8540?style=flat-square)](https://www.computer.org/csdl/journal/tq)</sub> IEEE Transactions on Dependable and Secure Computing
+- <sub>[![IEEE TNSM](https://img.shields.io/badge/IEEE%20TNSM-2e8540?style=flat-square)](https://www.comsoc.org/publications/journals/ieee-transactions-network-and-service-management)</sub> IEEE Transactions on Network and Service Management
+- <sub>[![IEEE OJSP](https://img.shields.io/badge/IEEE%20OJSP-2e8540?style=flat-square)](https://signalprocessingsociety.org/publications-resources/ieee-open-journal-signal-processing)</sub> IEEE Open Journal of Signal Processing
 
 #### Artifact Evaluation Committee
-- [USENIX OSDI 2026] 20th USENIX Symposium on Operating Systems Design and Implementation.
-- [USENIX NSDI 2027] 24th USENIX Symposium on Networked Systems Design and Implementation.
-- [USENIX Security 2027] The 36th USENIX Security Symposium.
-- [ISOC NDSS 2027] ISOC Network and Distributed System Security Symposium.
-- [ACM EuroSys 2027] The 22nd European Conference on Computer Systems.
-- [IEEE HPCA 2027] The 33rd IEEE International Symposium on High-Performance Computer Architecture.
+
+- <sub>[![USENIX OSDI 2026](https://img.shields.io/badge/USENIX%20OSDI%202026-2e8540?style=flat-square)](https://www.usenix.org/conference/osdi26)</sub> 20th USENIX Symposium on Operating Systems Design and Implementation.
+- <sub>[![USENIX NSDI 2027](https://img.shields.io/badge/USENIX%20NSDI%202027-2e8540?style=flat-square)](https://www.usenix.org/conference/nsdi27)</sub> 24th USENIX Symposium on Networked Systems Design and Implementation.
+- <sub>[![USENIX Security 2027](https://img.shields.io/badge/USENIX%20Security%202027-2e8540?style=flat-square)](https://www.usenix.org/conference/usenixsecurity27)</sub> The 36th USENIX Security Symposium.
+- <sub>[![ISOC NDSS 2027](https://img.shields.io/badge/ISOC%20NDSS%202027-2e8540?style=flat-square)](https://www.ndss-symposium.org/ndss2027/)</sub> Network and Distributed System Security (NDSS) Symposium 2027.
+- <sub>[![ACM EuroSys 2027](https://img.shields.io/badge/ACM%20EuroSys%202027-2e8540?style=flat-square)](https://2027.eurosys.org/)</sub> The 22nd European Conference on Computer Systems.
+- <sub>[![IEEE HPCA 2027](https://img.shields.io/badge/IEEE%20HPCA%202027-2e8540?style=flat-square)](https://hpca-conf.org/2027/)</sub> The 33rd IEEE International Symposium on High-Performance Computer Architecture.
 
