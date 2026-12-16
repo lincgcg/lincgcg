@@ -72,12 +72,15 @@
 
 ### Professional Service
 
-#### External Reviewer
+#### External Journal Reviewer / Conference PC Member or Reviewer
 
 - <sub><a href="https://www.comsoc.org/publications/journals/ieee-tnet"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20ToN%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE ToN"></a></sub> IEEE Transactions on Networking
 - <sub><a href="https://www.computer.org/csdl/journal/tq"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20TDSC%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE TDSC"></a></sub> IEEE Transactions on Dependable and Secure Computing
 - <sub><a href="https://www.comsoc.org/publications/journals/ieee-transactions-network-and-service-management"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20TNSM%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE TNSM"></a></sub> IEEE Transactions on Network and Service Management
 - <sub><a href="https://signalprocessingsociety.org/publications-resources/ieee-open-journal-signal-processing"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20OJSP%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE OJSP"></a></sub> IEEE Open Journal of Signal Processing
+- <sub><a href="https://www2027.thewebconf.org/"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22ACM%20WWW%202027%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=2.04%20height=.26%20fixedsize=true%5D%7D" height="20" alt="ACM WWW 2027"></a></sub> The ACM Web Conference 2027
+- <sub><a href="https://2027.ieeeicassp.org/"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20ICASSP%202027%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=2.04%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE ICASSP 2027"></a></sub> 2027 IEEE International Conference on Acoustics, Speech, and Signal Processing
+
 
 #### Artifact Evaluation Committee
 
