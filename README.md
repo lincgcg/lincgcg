@@ -74,7 +74,7 @@
 
 ### Professional Service
 
-#### External Journal Reviewer / Conference PC Member or Reviewer
+#### Journal External Reviewer / Conference PC Member or Reviewer
 
 - <sub><a href="https://www.comsoc.org/publications/journals/ieee-tnet"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20ToN%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE ToN"></a></sub> IEEE Transactions on Networking
 - <sub><a href="https://www.computer.org/csdl/journal/tq"><img src="https://quickchart.io/graphviz?format=svg&amp;graph=graph%7Bdpi=72%20pad=.006945%20bgcolor=transparent%20%22IEEE%20TDSC%22%5Bshape=box%20style=%22filled,rounded%22%20color=%22%232da44e%22%20fillcolor=white%20fontname=%22Helvetica-Bold%22%20fontsize=12%20width=1.15%20height=.26%20fixedsize=true%5D%7D" height="20" alt="IEEE TDSC"></a></sub> IEEE Transactions on Dependable and Secure Computing
